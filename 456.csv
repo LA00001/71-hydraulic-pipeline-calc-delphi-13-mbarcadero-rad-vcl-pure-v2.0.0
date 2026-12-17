@@ -1,0 +1,7 @@
+﻿parameter;value;unit
+velocity;0.353678;m/s
+reynolds;35367.765;-
+friction_factor;0.025576;-
+pressure_drop_pa;799.820;Pa
+specific_drop;15.9964;Pa/m
+flow_regime;Turbulent;-

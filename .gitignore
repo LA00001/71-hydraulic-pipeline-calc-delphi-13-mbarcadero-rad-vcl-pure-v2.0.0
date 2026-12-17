@@ -1,0 +1,9 @@
+﻿*.dcu
+*.dsk
+*.local
+*.identcache
+*.projdata
+*.tvsconfig
+*.dproj
+bin/
+__recovery/
